@@ -9,6 +9,6 @@ Tools:
 - data_fetcher.py: Downloads some or all of the data needed for a particular project/repo
 - spectrum_attributes.py: Computes/manages the spectrum attributes for a dataset
 - reference_set_integrator.py: Integrates all information from spectrum_attributes, search_submissions, manual_reviews into consensus_reference_set
-- converters/
--   convert_pepXML_to_pdmdd.py: Converts TPP pepXML output after PeptideProphet to PDMDD format for later integration
--   convert_Casanovo_to_pdmdd.py: Converts Casanovo output after PeptideProphet to PDMDD format for later integration
+- converters/: Set of converters of search engine output to PDMDD format for later integration
+- converters/convert_pepXML_to_pdmdd.py: Converts TPP pepXML output after PeptideProphet to PDMDD format for later integration
+- converters/convert_Casanovo_to_pdmdd.py: Converts Casanovo output after PeptideProphet to PDMDD format for later integration
